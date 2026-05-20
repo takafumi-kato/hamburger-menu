@@ -4,8 +4,8 @@ header {
 }
 .hamburger {
   position: fixed;
-  top: 0;
-  right: 0;
+  top: 10px;
+  right: 10px;
   width: 40px;
   height: 35px;
   display: flex;
@@ -16,6 +16,9 @@ header {
   padding: 0;
   z-index: 1;
   cursor: pointer;
+}
+.hamburger.active {
+  background-color: black;
 }
 .hamburger span {
   display: block;
